@@ -39,10 +39,10 @@ export const listings: Listing[] = [
   {
     id: 3, title: "Old Petes & KR Flower Market Heritage Walk", category: "Local Guides",
     location: "KR Market & Bangalore Fort, Bengaluru",
-     area: "KR Market",
+    area: "KR Market",
     latitude: 12.9634,
     longitude: 77.5760,
-     price: 750, unit: "person",
+    price: 750, unit: "person",
     hostId: "h3", hostName: "Shivanna K.", hostRole: "Certified Historian & Walking Guide", rating: 4.9, reviewsCount: 210,
     highlights: ["2.5-hour morning walking tour", "Filter coffee & masala dosa stop", "Historical trivia"],
     description: "Dawn in Asia's busiest flower market, then through the old petes — Chickpet, Avenue Road, Doddapete — to Bangalore Fort. Ends with filter coffee and masala dosa at a 100-year-old eatery.",
@@ -51,8 +51,7 @@ export const listings: Listing[] = [
   },
   {
     id: 4, title: "Colonial Cantonment & Cubbon Park Tree Trail", category: "Local Guides",
-    location: "Cubbon Park / MG Road, Bengaluru", 
-    area: "KR Market",
+    location: "Cubbon Park / MG Road, Bengaluru", area: "Cubbon Park",
     latitude: 12.9634,
     longitude: 77.5760,
     price: 650, unit: "person",
@@ -73,8 +72,7 @@ export const listings: Listing[] = [
   },
   {
     id: 6, title: "Traditional Filter Kaapi Brewing & South Indian Culinary Class", category: "Cultural Workshops",
-    location: "Basavanagudi (near Gandhi Bazaar), Bengaluru", 
-    area: "Basavanagudi",
+    location: "Basavanagudi (near Gandhi Bazaar), Bengaluru", area: "Basavanagudi",
     latitude: 12.9416,
     longitude: 77.5680, price: 850, unit: "session",
     hostId: "h6", hostName: "Ananya & Family", hostRole: "Heritage Home Cooks", rating: 5.0, reviewsCount: 172,

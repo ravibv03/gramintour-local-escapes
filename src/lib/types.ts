@@ -21,11 +21,8 @@ export interface Listing {
   category: Category;
   location: string;
   area: string;
-
-  //map coordiantes
   latitude?: number;
   longitude?: number;
-  
   price: number;
   unit: "night" | "person" | "session";
   hostId: string;

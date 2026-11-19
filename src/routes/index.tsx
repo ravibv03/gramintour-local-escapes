@@ -136,27 +136,17 @@ function Home() {
         </div>
       </section>
 
-
-<section className="border-t border-border">
-  <div className="mx-auto max-w-6xl px-4 py-12">
-
-    <div className="mb-6">
-      <h2 className="text-3xl font-bold">
-        Explore Bangalore
-      </h2>
-
-      <p className="mt-2 text-muted-foreground">
-        Discover amazing places and experiences across Bengaluru.
-      </p>
-    </div>
-
-    <div className="overflow-hidden rounded-2xl border">
-      <BangaloreMap />
-    </div>
-
-  </div>
-</section>
-
+      <section className="border-t border-border">
+        <div className="mx-auto max-w-6xl px-4 py-12">
+          <div className="mb-6">
+            <h2 className="text-3xl font-bold">Explore Bangalore</h2>
+            <p className="mt-2 text-muted-foreground">Discover amazing places and experiences across Bengaluru.</p>
+          </div>
+          <div className="overflow-hidden rounded-2xl border">
+            <BangaloreMap />
+          </div>
+        </div>
+      </section>
       <section className="border-t border-border bg-secondary/40">
         <div className="mx-auto max-w-6xl px-4 py-10">
           <h2 className="font-display text-2xl font-bold">Travelers love NammaVibe</h2>
