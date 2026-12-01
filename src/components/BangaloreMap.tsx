@@ -10,7 +10,6 @@ import "leaflet/dist/leaflet.css";
 import { listings } from "@/lib/mock-data";
 
 export default function BangaloreMap() {
-
   const bangaloreListings = listings.filter(
     (listing) =>
       listing.status === "approved" &&
@@ -25,13 +24,15 @@ export default function BangaloreMap() {
       scrollWheelZoom={true}
       style={{ height: "500px", width: "100%" }}
     >
+      {/* Esri World Street Map */}
       <TileLayer
-        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-        url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+        url="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}"
+        attribution="Tiles &copy; Esri — Sources: Esri, HERE, Garmin, USGS, and OpenStreetMap contributors"
+        maxZoom={19}
       />
 
+      {/* Listing Markers */}
       {bangaloreListings.map((listing) => (
-
         <CircleMarker
           key={listing.id}
           center={[
@@ -53,7 +54,6 @@ export default function BangaloreMap() {
         >
           <Popup>
             <div style={{ width: "190px" }}>
-
               <img
                 src={listing.images[0]}
                 alt={listing.title}
@@ -75,14 +75,14 @@ export default function BangaloreMap() {
                 ₹{listing.price} / {listing.unit}
               </p>
 
-              <p>⭐ {listing.rating} ({listing.reviewsCount} reviews)</p>
+              <p>
+                ⭐ {listing.rating} ({listing.reviewsCount} reviews)
+              </p>
 
               <p>{listing.category}</p>
-
             </div>
           </Popup>
         </CircleMarker>
-
       ))}
     </MapContainer>
   );

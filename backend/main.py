@@ -16,5 +16,6 @@ def database_test():
     try:
         test_connection()
         return {"status": "Database connected successfully"}
-    except Exception:
+    except Exception as e:
+        print("DATABASE ERROR:", repr(e), flush=True)
         return {"status": "Database connection failed"}
